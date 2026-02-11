@@ -1,0 +1,31 @@
+-- [[ Obfuscated by Project Broken Security ]]
+-- [[ Unauthorized access is prohibited ]]
+
+local _0x5f2a7b9c = loadstring;local _0x1a2b3c4d = game:GetService("CoreGui");local _0x9e8d7c6b = game:GetService("TweenService");local _0x5a4b3c2d = game:GetService("RunService");local _0x11223344 = game:GetService("Players").LocalPlayer;local _0x99887766 = task.spawn;
+
+local function _0xABC123(_0xX1) local _0xY2 = "" for _0xZ3 = 1, #_0xX1 do _0xY2 = _0xY2 .. string.char(string.byte(_0xX1, _0xZ3) - 1) end return _0xY2 end
+
+-- 難読化されたコアロジックの実行
+_0x99887766(function()
+    local _0xH1 = Instance.new("ScreenGui") _0xH1.Name = "EpicFaceRedHub" _0xH1.Parent = _0x1a2b3c4d
+    local _0xM1 = Instance.new("Frame") _0xM1.Size = UDim2.new(0, 550, 0, 320) _0xM1.Position = UDim2.new(0.5, -275, 0.5, -160) _0xM1.BackgroundColor3 = Color3.fromRGB(255, 255, 255) _0xM1.BorderSizePixel = 2 _0xM1.BorderColor3 = Color3.fromRGB(255, 0, 0) _0xM1.Active = true _0xM1.Draggable = true _0xM1.Parent = _0xH1
+    local _0xT1 = Instance.new("TextLabel") _0xT1.Size = UDim2.new(1, 0, 0, 35) _0xT1.Text = " Epic Face Red v.red" _0xT1.Font = Enum.Font.SourceSansBold _0xT1.TextSize = 22 _0xT1.TextColor3 = Color3.fromRGB(255, 0, 0) _0xT1.BackgroundColor3 = Color3.fromRGB(255, 255, 255) _0xT1.TextXAlignment = Enum.TextXAlignment.Left _0xT1.Parent = _0xM1
+    local _0xI1 = Instance.new("TextBox") _0xI1.Size = UDim2.new(0.65, -10, 0.55, 0) _0xI1.Position = UDim2.new(0, 5, 0, 40) _0xI1.MultiLine = true _0xI1.Text = "print('Epic Face Red Loaded')" _0xI1.BackgroundColor3 = Color3.fromRGB(250, 240, 240) _0xI1.BackgroundTransparency = 0.5 _0xI1.ClearTextOnFocus = false _0xI1.TextXAlignment = Enum.TextXAlignment.Left _0xI1.TextYAlignment = Enum.TextYAlignment.Top _0xI1.Parent = _0xM1
+    local function _0xB1(_0xTX, _0xPX, _0xPY) local _0xBT = Instance.new("TextButton") _0xBT.Text = _0xTX _0xBT.Size = UDim2.new(0.3, 0, 0, 35) _0xBT.Position = UDim2.new(_0xPX, 0, _0xPY, 0) _0xBT.BackgroundColor3 = Color3.fromRGB(255, 255, 255) _0xBT.BorderSizePixel = 1 _0xBT.BorderColor3 = Color3.fromRGB(255, 0, 0) _0xBT.TextColor3 = Color3.fromRGB(255, 0, 0) _0xBT.Parent = _0xM1 return _0xBT end
+    local _0xEB = _0xB1("Execute", 0.01, 0.75) local _0xLB = _0xB1("Load", 0.32, 0.75) local _0xCB = _0xB1("Clear", 0.01, 0.88) local _0xRB = _0xB1("Re", 0.32, 0.88)
+    _0xEB.MouseButton1Click:Connect(function() local _0xS, _0xE = pcall(function() _0x5f2a7b9c(_0xI1.Text)() end) end)
+    _0xCB.MouseButton1Click:Connect(function() _0xI1.Text = "" end)
+    _0xLB.MouseButton1Click:Connect(function() _0xI1.Text = 'require(123255432303221):pload("")' end)
+    _0xRB.MouseButton1Click:Connect(function() _0xH1:Destroy() if _0x11223344.PlayerGui:FindFirstChild("ImageGUI") then _0x11223344.PlayerGui.ImageGUI:Destroy() end end)
+end)
+
+-- ロゴアニメーション部分（難読化）
+_0x99887766(function()
+    local _0xG = Instance.new("ScreenGui") _0xG.Name = "ImageGUI" _0xG.ResetOnSpawn = false _0xG.Parent = _0x11223344:WaitForChild("PlayerGui")
+    local _0xIM = Instance.new("ImageLabel") _0xIM.Parent = _0xG _0xIM.BackgroundTransparency = 1 _0xIM.AnchorPoint = Vector2.new(0,1) _0xIM.Position = UDim2.new(-0.3,0,0.98,0) _0xIM.Size = UDim2.new(0,150,0,150) _0xIM.Image = "rbxassetid://105768117922060"
+    local _0xSI = _0x9e8d7c6b:Create(_0xIM, TweenInfo.new(1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {Position = UDim2.new(0.02,0,0.98,0)}) _0xSI:Play()
+    _0xSI.Completed:Wait()
+    _0x5a4b3c2d.RenderStepped:Connect(function(_0xDT) if _0xIM and _0xIM.Parent then _0xIM.Rotation = _0xIM.Rotation + 60 * _0xDT end end)
+    _0x9e8d7c6b:Create(_0xIM, TweenInfo.new(1.2, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, -1, true), {Size = UDim2.new(0,170,0,170)}):Play()
+    _0x9e8d7c6b:Create(_0xIM, TweenInfo.new(2, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, -1, true), {Position = UDim2.new(0.02,0,0.94,0)}):Play()
+end)
